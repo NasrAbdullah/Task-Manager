@@ -25,3 +25,16 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Local environment files
+.env.*
+!.env.example
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# IDE and editor temporary files
+*.swp
+*.swo
